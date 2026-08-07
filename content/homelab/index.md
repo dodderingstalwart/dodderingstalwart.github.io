@@ -1,6 +1,7 @@
 ---
 title: "Homelab"
 description: "A description of my Homelab"
+date: 2026-08-06
 ---
 This is the start of my [Homelab](https://github.com/dodderingstalwart/homelab).
 ### Setting up the hardware for the Homelab.
