@@ -20,6 +20,11 @@
   pageRef = "carnac"
   weight = 10
 
+[[main]]
+  name = "RTtracker"
+  pageRef= "rttracker"
+  weight = 10
+
 #[[main]]
 #  name = "example sub-menu 1"
 #  parent = "Parent"
